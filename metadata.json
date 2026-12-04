@@ -1,0 +1,6 @@
+{
+  "name": "Godot Interactive Lab",
+  "description": "تجربه تعاملی آموزش موتور بازی‌سازی Godot 4 — شبیه‌ساز ادیتور ۲ بعدی با ماموریت‌های عملی، شناخت پنل‌ها و اجرای زنده بازی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
